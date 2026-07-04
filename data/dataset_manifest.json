@@ -1,0 +1,58 @@
+[
+  {
+    "subject": "DBMS",
+    "filename": "Database Management Systems.pdf",
+    "pdf_path": "Textbooks/Database Management Systems.pdf",
+    "total_pages": 1086,
+    "output_file": "data/cleaned/UNKNOWN_Database_Management_Systems.json"
+  },
+  {
+    "subject": "ML",
+    "filename": "Machine Learning Mastery with Python Understand Your Data, Create Accurate Models and Work Projects End-To-End (Jason Brownlee) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+    "pdf_path": "Textbooks/Machine Learning Mastery with Python Understand Your Data, Create Accurate Models and Work Projects End-To-End (Jason Brownlee) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+    "total_pages": 179,
+    "output_file": "data/cleaned/UNKNOWN_Machine_Learning_Mastery_with_Python_Understand_Your_Data,_Create_Accurate_Models_and_Work_Projects_End-To-End_(Jason_Brownlee)_(z-library.sk,_1lib.sk,_z-lib.sk).json"
+  },
+  {
+    "subject": "OS",
+    "filename": "Operating Systems.pdf",
+    "pdf_path": "Textbooks/Operating Systems.pdf",
+    "total_pages": 575,
+    "output_file": "data/cleaned/UNKNOWN_Operating_Systems.json"
+  },
+  {
+    "subject": "DBMS",
+    "filename": "20260330_163713_Acceptance_Letter_LBRJ-2914.pdf",
+    "pdf_path": "Textbooks/uploads/20260330_163713_Acceptance_Letter_LBRJ-2914.pdf",
+    "total_pages": 1,
+    "output_file": "data/cleaned/DBMS_20260330_163713_Acceptance_Letter_LBRJ-2914.json"
+  },
+  {
+    "subject": "OS",
+    "filename": "20260330_171226_OOP_Through_Java_Unit_-_4.pdf",
+    "pdf_path": "Textbooks/uploads/20260330_171226_OOP_Through_Java_Unit_-_4.pdf",
+    "total_pages": 13,
+    "output_file": "data/cleaned/OS_20260330_171226_OOP_Through_Java_Unit_-_4.json"
+  },
+  {
+    "subject": "OS",
+    "filename": "20260406_090343_OOP_Through_Java_Unit_-_4__1_.pdf",
+    "pdf_path": "Textbooks/uploads/20260406_090343_OOP_Through_Java_Unit_-_4__1_.pdf",
+    "total_pages": 13,
+    "output_file": "data/cleaned/OS_20260406_090343_OOP_Through_Java_Unit_-_4__1_.json"
+  },
+  {
+    "subject": "OS",
+    "filename": "20260406_090356_OOP_Through_Java_Unit_-_4__1_.pdf",
+    "pdf_path": "Textbooks/uploads/20260406_090356_OOP_Through_Java_Unit_-_4__1_.pdf",
+    "total_pages": 13,
+    "output_file": "data/cleaned/OS_20260406_090356_OOP_Through_Java_Unit_-_4__1_.json"
+  },
+  {
+    "subject": "OS",
+    "filename": "20260406_090554_OOP_Through_Java_Unit_-_4__1_.pdf",
+    "pdf_path": "Textbooks/uploads/20260406_090554_OOP_Through_Java_Unit_-_4__1_.pdf",
+    "total_pages": 13,
+    "output_file": "data/cleaned/OS_20260406_090554_OOP_Through_Java_Unit_-_4__1_.json"
+  }
+]

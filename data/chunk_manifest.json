@@ -1,0 +1,50 @@
+[
+  {
+    "subject": "DBMS",
+    "filename": "Database Management Systems.pdf",
+    "total_chunks": 987,
+    "chunk_file": "data/chunks/DBMS_Database_Management_Systems_chunks.json"
+  },
+  {
+    "subject": "ML",
+    "filename": "Machine Learning Mastery with Python Understand Your Data, Create Accurate Models and Work Projects End-To-End (Jason Brownlee) (z-library.sk, 1lib.sk, z-lib.sk).pdf",
+    "total_chunks": 106,
+    "chunk_file": "data/chunks/ML_Machine_Learning_Mastery_with_Python_Understand_Yo_chunks.json"
+  },
+  {
+    "subject": "OS",
+    "filename": "Operating Systems.pdf",
+    "total_chunks": 558,
+    "chunk_file": "data/chunks/OS_Operating_Systems_chunks.json"
+  },
+  {
+    "subject": "DBMS",
+    "filename": "20260330_163713_Acceptance_Letter_LBRJ-2914.pdf",
+    "total_chunks": 1,
+    "chunk_file": "data/chunks/DBMS_20260330_163713_Acceptance_Letter_LBRJ-2914_chunks.json"
+  },
+  {
+    "subject": "OS",
+    "filename": "20260330_171226_OOP_Through_Java_Unit_-_4.pdf",
+    "total_chunks": 5,
+    "chunk_file": "data/chunks/OS_20260330_171226_OOP_Through_Java_Unit_-_4_chunks.json"
+  },
+  {
+    "subject": "OS",
+    "filename": "20260406_090343_OOP_Through_Java_Unit_-_4__1_.pdf",
+    "total_chunks": 5,
+    "chunk_file": "data/chunks/OS_20260406_090343_OOP_Through_Java_Unit_-_4__1__chunks.json"
+  },
+  {
+    "subject": "OS",
+    "filename": "20260406_090356_OOP_Through_Java_Unit_-_4__1_.pdf",
+    "total_chunks": 5,
+    "chunk_file": "data/chunks/OS_20260406_090356_OOP_Through_Java_Unit_-_4__1__chunks.json"
+  },
+  {
+    "subject": "OS",
+    "filename": "20260406_090554_OOP_Through_Java_Unit_-_4__1_.pdf",
+    "total_chunks": 5,
+    "chunk_file": "data/chunks/OS_20260406_090554_OOP_Through_Java_Unit_-_4__1__chunks.json"
+  }
+]
